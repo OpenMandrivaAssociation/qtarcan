@@ -16,6 +16,7 @@ BuildRequires:	pkgconfig(arcan-shmif)
 BuildRequires:	pkgconfig(arcan-shmif-ext)
 BuildRequires:	pkgconfig(freetype2)
 BuildRequires:	pkgconfig(gbm)
+BuildRequires:	pkgconfig(libdrm)
 Supplements:	(arcan and %{mklibname Qt6Gui})
 
 %description
