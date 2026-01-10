@@ -15,6 +15,7 @@ BuildRequires:	cmake(Qt6OpenGL)
 BuildRequires:	pkgconfig(arcan-shmif)
 BuildRequires:	pkgconfig(arcan-shmif-ext)
 BuildRequires:	pkgconfig(freetype2)
+BuildRequires:	pkgconfig(gbm)
 Supplements:	(arcan and %{mklibname Qt6Gui})
 
 %description
