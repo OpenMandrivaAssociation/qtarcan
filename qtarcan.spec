@@ -8,8 +8,12 @@ License:	GPL
 Group:		System/Libraries
 BuildSystem:	cmake
 BuildOption:	-DQT_PLUGIN_PREFIX=%{_qtdir}/plugins/platforms
+BuildRequires:	cmake(Qt6)
+BuildRequires:	cmake(Qt6Core)
+BuildRequires:	cmake(Qt6Gui)
 BuildRequires:	pkgconfig(arcan-shmif)
 BuildRequires:	pkgconfig(arcan-shmif-ext)
+Supplements:	(arcan and %{mklibname Qt6Gui})
 
 %description
 This plugin implements a Qt platform abstraction for Arcan.
