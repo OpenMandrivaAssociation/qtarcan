@@ -11,6 +11,7 @@ BuildOption:	-DQT_PLUGIN_PREFIX=%{_qtdir}/plugins/platforms
 BuildRequires:	cmake(Qt6)
 BuildRequires:	cmake(Qt6Core)
 BuildRequires:	cmake(Qt6Gui)
+BuildRequires:	cmake(Qt6OpenGL)
 BuildRequires:	pkgconfig(arcan-shmif)
 BuildRequires:	pkgconfig(arcan-shmif-ext)
 Supplements:	(arcan and %{mklibname Qt6Gui})
